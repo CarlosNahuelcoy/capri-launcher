@@ -1,11 +1,11 @@
 {
     "schema":  1,
     "launcher":  {
-                     "version":  "1.3.16",
+                     "version":  "1.3.17",
                      "page":  "https://github.com/CarlosNahuelcoy/capri-launcher/releases/latest",
-                     "exe":  "https://github.com/CarlosNahuelcoy/capri-launcher/releases/download/launcher-v1.3.16/CapriLauncher.exe",
-                     "size":  4702720,
-                     "sha256":  "dc782b4a9f9eb7bcc3866747ab280f02ec8320cb9974c0bd48e3175f4a5ec65d"
+                     "exe":  "https://github.com/CarlosNahuelcoy/capri-launcher/releases/download/launcher-v1.3.17/CapriLauncher.exe",
+                     "size":  4714496,
+                     "sha256":  "6ad882bdf0de3ea22bc3cb7b16dd985e686319000ae152ab6b101c9a0f6da286"
                  },
     "game":  {
                  "version":  "2.5",
