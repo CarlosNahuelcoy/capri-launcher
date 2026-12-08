@@ -952,7 +952,7 @@
                        "id":  "polish",
                        "name":  "Polish",
                        "nameEs":  "Polaco",
-                       "nexusFile":  183337,
+                       "nexusFile":  189146,
                        "zip":  "https://github.com/CarlosNahuelcoy/capri-launcher/releases/download/capri-1.25/CapriVoice_Polish.zip",
                        "sha256":  "36be9e6b699dbc4def88cbef8be87cbb9f544103c9d097cb416845a23be2aa78",
                        "size":  3463,
