@@ -8,33 +8,33 @@
                      "sha256":  "e63463046c32c5d66ee44cc120e5fa3fdec208444d176f7266b06c3510fb2408"
                  },
     "game":  {
-                 "version":  "2.5",
-                 "steamAppId":  1091500,
-                 "versions":  {
-                                  "2.5":  {
-                                              "below":  {
-                                                            "red4ext":  "1.32.0",
-                                                            "cet":  "1.39.0",
-                                                            "codeware":  "1.22.0",
-                                                            "archivexl":  "1.29.0",
-                                                            "modsettings":  "0.2.39"
-                                                        }
-                                          },
-                                  "2.51":  {
-                                               "min":  {
-                                                           "red4ext":  "1.32.0",
-                                                           "cet":  "1.39.2",
-                                                           "codeware":  "1.22.0",
-                                                           "archivexl":  "1.29.0",
-                                                           "modsettings":  "0.2.39"
-                                                       },
-                                               "waiting":  [
-                                                               "reddata",
-                                                               "redfilesystem"
-                                                           ]
-                                           }
-                              }
-             },
+        "version": "2.51",
+        "steamAppId": 1091500,
+        "versions": {
+            "2.5": {
+                "min": {
+                    "red4ext": "1.31.0",
+                    "cet": "1.38.1",
+                    "codeware": "1.21.2",
+                    "redhttpclient": "0.8.0",
+                    "reddata": "0.11.0",
+                    "redfilesystem": "0.16.0",
+                    "archivexl": "1.28.6",
+                    "modsettings": "0.2.28"
+                },
+                "below": {
+                    "red4ext": "1.32.0",
+                    "cet": "1.39.0",
+                    "codeware": "1.22.0",
+                    "redhttpclient": "0.9.0",
+                    "reddata": "0.12.0",
+                    "redfilesystem": "0.17.0",
+                    "archivexl": "1.29.0",
+                    "modsettings": "0.2.39"
+                }
+            }
+        }
+    },
     "capri":  {
                   "version":  "1.25",
                   "nexusMod":  37034,
@@ -1008,7 +1008,7 @@
                              "id":  "red4ext",
                              "name":  "RED4ext",
                              "nexus":  2380,
-                             "min":  "1.31.0",
+                             "min":  "1.32.0",
                              "files":  [
                                            "red4ext/RED4ext.dll",
                                            "bin/x64/winmm.dll"
@@ -1038,7 +1038,7 @@
                              "id":  "cet",
                              "name":  "Cyber Engine Tweaks",
                              "nexus":  107,
-                             "min":  "1.38.1",
+                             "min":  "1.39.2",
                              "files":  [
                                            "bin/x64/plugins/cyber_engine_tweaks.asi",
                                            "bin/x64/version.dll"
@@ -1050,7 +1050,7 @@
                              "id":  "codeware",
                              "name":  "Codeware",
                              "nexus":  7780,
-                             "min":  "1.21.2",
+                             "min":  "1.22.1",
                              "files":  [
                                            "red4ext/plugins/Codeware/Codeware.dll"
                                        ],
@@ -1061,7 +1061,7 @@
                              "id":  "redhttpclient",
                              "name":  "RedHttpClient",
                              "nexus":  14192,
-                             "min":  "0.8.0",
+                             "min":  "0.9.0",
                              "files":  [
                                            "red4ext/plugins/RedHttpClient/RedHttpClient.dll",
                                            "r6/scripts/RedHttpClient/RedHttpClient.reds"
@@ -1073,7 +1073,7 @@
                              "id":  "reddata",
                              "name":  "RedData",
                              "nexus":  14139,
-                             "min":  "0.11.0",
+                             "min":  "0.12.0",
                              "files":  [
                                            "red4ext/plugins/RedData/RedData.dll",
                                            "r6/scripts/RedData/RedData.reds",
@@ -1086,7 +1086,7 @@
                              "id":  "redfilesystem",
                              "name":  "RedFileSystem",
                              "nexus":  13378,
-                             "min":  "0.16.0",
+                             "min":  "0.17.0",
                              "files":  [
                                            "red4ext/plugins/RedFileSystem/RedFileSystem.dll",
                                            "r6/scripts/RedFileSystem/RedFileSystem.reds"
@@ -1098,7 +1098,7 @@
                              "id":  "archivexl",
                              "name":  "ArchiveXL",
                              "nexus":  4198,
-                             "min":  "1.28.6",
+                             "min":  "1.29.1",
                              "files":  [
                                            "red4ext/plugins/ArchiveXL/ArchiveXL.dll"
                                        ],
@@ -1109,7 +1109,7 @@
                              "id":  "modsettings",
                              "name":  "Mod Settings",
                              "nexus":  4885,
-                             "min":  "0.2.28",
+                             "min":  "0.2.39",
                              "files":  [
                                            "red4ext/plugins/mod_settings/mod_settings.dll"
                                        ],
