@@ -1,15 +1,39 @@
 {
     "schema":  1,
     "launcher":  {
-                     "version":  "1.3.17",
+                     "version":  "1.3.18",
                      "page":  "https://github.com/CarlosNahuelcoy/capri-launcher/releases/latest",
-                     "exe":  "https://github.com/CarlosNahuelcoy/capri-launcher/releases/download/launcher-v1.3.17/CapriLauncher.exe",
-                     "size":  4714496,
-                     "sha256":  "6ad882bdf0de3ea22bc3cb7b16dd985e686319000ae152ab6b101c9a0f6da286"
+                     "exe":  "https://github.com/CarlosNahuelcoy/capri-launcher/releases/download/launcher-v1.3.18/CapriLauncher.exe",
+                     "size":  4753920,
+                     "sha256":  "e63463046c32c5d66ee44cc120e5fa3fdec208444d176f7266b06c3510fb2408"
                  },
     "game":  {
                  "version":  "2.5",
-                 "steamAppId":  1091500
+                 "steamAppId":  1091500,
+                 "versions":  {
+                                  "2.5":  {
+                                              "below":  {
+                                                            "red4ext":  "1.32.0",
+                                                            "cet":  "1.39.0",
+                                                            "codeware":  "1.22.0",
+                                                            "archivexl":  "1.29.0",
+                                                            "modsettings":  "0.2.39"
+                                                        }
+                                          },
+                                  "2.51":  {
+                                               "min":  {
+                                                           "red4ext":  "1.32.0",
+                                                           "cet":  "1.39.2",
+                                                           "codeware":  "1.22.0",
+                                                           "archivexl":  "1.29.0",
+                                                           "modsettings":  "0.2.39"
+                                                       },
+                                               "waiting":  [
+                                                               "reddata",
+                                                               "redfilesystem"
+                                                           ]
+                                           }
+                              }
              },
     "capri":  {
                   "version":  "1.25",
